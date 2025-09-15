@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>History of Orangutans</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #fff;
+      background: url('orangutan.png') no-repeat center center fixed;
+      background-size: cover;
+    }
+    header {
+      background: rgba(0,0,0,0.7);
+      padding: 2rem;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin: 0;
+    }
+    nav {
+      margin-top: 1rem;
+    }
+    nav a {
+      margin: 0 1rem;
+      text-decoration: none;
+      color: #ffd166;
+      font-weight: bold;
+    }
+    section {
+      background: rgba(0,0,0,0.65);
+      margin: 2rem auto;
+      padding: 2rem;
+      border-radius: 12px;
+      width: 90%;
+      max-width: 900px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    }
+    section h2 {
+      color: #ffd166;
+    }
+    .interactive {
+      margin-top: 1rem;
+      padding: 1rem;
+      background: rgba(255,255,255,0.1);
+      border-radius: 8px;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background: rgba(0,0,0,0.7);
+      margin-top: 2rem;
+    }
+    button {
+      background: #ffd166;
+      border: none;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    button:hover {
+      background: #fca311;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>The History of Orangutans</h1>
+    <nav>
+      <a href="#origin">Origins</a>
+      <a href="#ancestors">Ancestors</a>
+      <a href="#evolution">Evolution</a>
+      <a href="#conservation">Conservation</a>
+    </nav>
+  </header>
+
+  <section id="origin">
+    <h2>Where Do Orangutans Come From?</h2>
+    <p>Orangutans are great apes found in the rainforests of Borneo and Sumatra. Their name means “person of the forest” in Malay. They are the only great apes native to Asia, with populations that have adapted to dense, tropical ecosystems for millions of years.</p>
+  </section>
+
+  <section id="ancestors">
+    <h2>Their Ancient Ancestors</h2>
+    <p>Fossil evidence shows that orangutans belong to the hominid family, which also includes gorillas, chimpanzees, and humans. Their lineage split from humans about 12–16 million years ago. Ancient ancestors like <em>Sivapithecus</em> lived in parts of Asia and shared many similarities with modern orangutans.</p>
+  </section>
+
+  <section id="evolution">
+    <h2>Evolution and Adaptation</h2>
+    <p>Over time, orangutans developed long arms and strong hands for climbing trees, and a mostly fruit-based diet. Unlike other great apes, they live a largely solitary life. Their slow reproduction cycle makes them vulnerable to environmental threats.</p>
+    <div class="interactive">
+      <p><strong>Did you know?</strong> Click below to reveal a fact!</p>
+      <button onclick="showFact()">Show Fact</button>
+      <p id="fact" style="display:none; margin-top:1rem; color:#ffd166;"></p>
+    </div>
+  </section>
+
+  <section id="conservation">
+    <h2>Modern Conservation</h2>
+    <p>Today, orangutans are critically endangered due to deforestation, illegal hunting, and the palm oil industry. Conservation groups are working tirelessly to protect their habitats and ensure their survival for future generations.</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Educational Wildlife Project | Share this site with others to spread awareness.</p>
+  </footer>
+
+  <script>
+    function showFact() {
+      document.getElementById('fact').style.display = 'block';
+      document.getElementById('fact').innerText = "Orangutans share about 97% of their DNA with humans!";
+    }
+  </script>
+</body>
+</html>
